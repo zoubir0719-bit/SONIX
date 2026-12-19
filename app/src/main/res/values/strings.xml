@@ -1,0 +1,13 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SONIX</string>
+    <string name="app_tagline">YOUR MUSIC. YOUR MOMENT.</string>
+    <string name="music_library">مكتبتي الموسيقية</string>
+    <string name="no_songs">لا توجد أغاني على جهازك حالياً</string>
+    <string name="unknown_artist">فنان غير معروف</string>
+    <string name="play">تشغيل</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="next">التالي</string>
+    <string name="previous">السابق</string>
+</resources>
